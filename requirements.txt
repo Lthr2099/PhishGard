@@ -1,0 +1,7 @@
+# "requirements.txt" liste les bibliothèques nécessaires pour faire fonctionner Le projet.
+# Ceci me permet de garantir la reproducibilité du projet et faciliter son deploiement.
+
+streamlit
+pandas
+scikit-learn
+numpy
